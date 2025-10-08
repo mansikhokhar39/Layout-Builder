@@ -1,0 +1,11 @@
+/* Write your CSS here */
+.footer-container {
+  background-color: #64748b;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  align-items: center;
+  position: bottom-fixed;
+}

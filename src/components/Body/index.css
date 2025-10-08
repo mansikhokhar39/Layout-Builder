@@ -1,0 +1,71 @@
+/* Write your CSS here */
+.body-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  min-height: 50vh;
+}
+.list-items {
+  list-style-type: none;
+}
+.left-container {
+  align-self: stretch;
+  height: 50vh;
+  width: 30vw;
+  color: #475569;
+  background-color: #e2e8f0;
+  padding: 32px;
+  margin: 20px;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  background-color: #f1f5f9;
+  height: 50vh;
+  padding: 32px;
+  margin: 20px;
+}
+.para {
+  color: #475569;
+  text-align: center;
+  font-family: 'Roboto';
+  font-size: 20px;
+  margin: 0px;
+}
+.heading {
+  color: #475569;
+  text-align: center;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 600;
+}
+.right-navbar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-self: stretch;
+  background-color: #e2e8f0;
+  height: 50vh;
+  width: 30vw;
+  padding: 32px;
+  margin: 20px;
+}
+.ad-box-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.ad-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 20px;
+  height: 150px;
+  width: 180px;
+  border: 1px solid #64748b;
+  margin: 5px;
+}
